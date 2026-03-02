@@ -1,1 +1,1 @@
-# claude-project
+# claude-projects
